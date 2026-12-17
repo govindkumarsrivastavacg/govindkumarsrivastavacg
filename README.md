@@ -1,101 +1,113 @@
-# 👨‍💻 Govind Kumar Srivastava
+# Hi 👋, I'm Govind Kumar Srivastava
 
-### Building. Learning. Innovating.
+<h3 align="center">B.Tech Student • AI Enthusiast • Aspiring Software Developer</h3>
 
-**B.Tech Student | AI Enthusiast | Aspiring Software Developer**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Learning+AI+%7C+Java+%7C+Python+%7C+C%2B%2B;Exploring+Web+Development;Building+Projects+and+Learning+Every+Day!" alt="Typing SVG" />
+</p>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Learning+Java+%7C+Python+%7C+C%2B%2B;Building+Web+Experiences;Turning+Ideas+Into+Code)
-
-![Profile Views](https://komarev.com/ghpvc/?username=govindkumarsrivastavacg&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/govindkumarsrivastavacg?style=for-the-badge&color=6C63FF&label=FOLLOWERS)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=govindkumarsrivastavacg&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/govindkumarsrivastavacg?label=Followers&style=flat-square&logo=github" alt="GitHub Followers" />
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a B.Tech student passionate about technology, programming, and exploring the possibilities of Artificial Intelligence.
-
-- 🎓 Studying at **Swaminarayan University**
-- 🤖 Interested in **Artificial Intelligence**
-- 💻 Learning **Java, Python, C, C++ and JavaScript**
+- 🎓 B.Tech Student at **Swaminarayan University**
+- 🤖 Passionate about **Artificial Intelligence**
+- 💻 Currently learning **Java, Python, C, C++ & JavaScript**
 - 🌐 Exploring **Web Development**
 - 🧠 Practicing **Data Structures & Algorithms**
-- 🔨 Turning ideas into practical projects
-
-> Always curious. Always learning. Always building.
+- 🔨 Building projects to turn what I learn into something practical
+- 📚 Always learning and experimenting with new technologies
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
+### Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" alt="Programming Languages" />
+</p>
 
-**Web Development**
+### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="Web Development" />
+</p>
 
-**Tools & Platforms**
+### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🎯 Current Focus
-
-| Area | What I'm Exploring |
-|:---|:---|
-| 🤖 Artificial Intelligence | AI concepts and intelligent technologies |
-| 💻 Programming | Java, Python, C and C++ |
-| 🧩 DSA | Algorithms and problem solving |
-| 🌐 Web Development | Interactive web experiences |
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
+</p>
 
 ---
 
-## 📊 GitHub Analytics
+## 📚 Currently Learning
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=govindkumarsrivastavacg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&icon_color=8B5CF6&text_color=E2E8F0)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=govindkumarsrivastavacg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&text_color=E2E8F0)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=govindkumarsrivastavacg&theme=tokyonight&hide_border=true&background=0B1B23&ring=00C9FF&fire=8B5CF6&currStreakLabel=00C9FF)
-
----
-
-## 🏆 GitHub Achievements
-
-![GitHub Trophies](https://gitshine.com/trophy?username=govindkumarsrivastavacg&theme=tokyonight&no-frame=true&no-bg=true&column=4)
+- 🤖 Artificial Intelligence
+- ☕ JavaScript
+- 🐍 Python
+- 🧩 Data Structures & Algorithms
+- 🌐 Web Development
+- 💡 Problem Solving
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Stats
 
-![Contribution Graph](https://gitbanners.com/govindkumarsrivastavacg/activity.svg?theme=tokyo-night&border=0)
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govind-kumar-srivastava-368269427/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:govind.kumar.srivastava.cg@gmail.com)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/govindkumarsrivastavacg)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=govindkumarsrivastavacg&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=govindkumarsrivastavacg&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages" />
+</p>
 
 ---
 
-### 💡 One Line to Remember
+## 🔥 GitHub Streak
 
-> "Great things are built one line of code at a time."
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=govindkumarsrivastavacg&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-**Thanks for visiting my profile!** 🚀
+## 🏆 GitHub Trophies
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1B23,50:312E81,100:00C9FF&height=120&section=footer)
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=govindkumarsrivastavacg&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://gitbanners.com/govindkumarsrivastavacg/activity.svg?theme=tokyo-night&border=0" alt="Contribution Graph" />
+</p>
+
+## 🌎 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/govind-kumar-srivastava-368269427/">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:govind.kumar.srivastava.cg@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+  <a href="https://github.com/govindkumarsrivastavacg">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+## 💡 A Little Reminder
+
+<p align="center">
+  <i>"Code. Learn. Build. Repeat."</i> 🚀
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:00C9FF&height=120&section=footer" alt="Footer" />
+</p>
+
