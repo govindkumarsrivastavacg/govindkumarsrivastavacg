@@ -19,7 +19,7 @@ B.Tech Student • AI Enthusiast • Aspiring Software Developer
 
 * 🎓 B.Tech Student at **Swaminarayan University**
 * 🤖 Passionate about **Artificial Intelligence**
-* 💻 Currently learning **Java, Python, C & JavaScript**
+* 💻 Currently learning **Java, Python, C,C++ & JavaScript**
 * 🌐 Exploring **Web Development**
 * 🧠 Practicing **Data Structures & Algorithms**
 * 🔨 Building projects to turn what I learn into something practical
@@ -52,7 +52,7 @@ B.Tech Student • AI Enthusiast • Aspiring Software Developer
 ## 📚 Currently Learning
 
 * 🤖 Artificial Intelligence
-* ☕ Java
+* ☕ JavaScript
 * 🐍 Python
 * 🧩 Data Structures & Algorithms
 * 🌐 Web Development
