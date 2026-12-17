@@ -1,15 +1,17 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================================================== -->
+<!--                    HERO SECTION                    -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1B23,50:312E81,100:00C9FF&height=180&section=header&text=GOVIND%20KUMAR%20SRIVASTAVA&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Building%20%7C%20Learning%20%7C%20Innovating&descAlignY=68&descSize=16" width="100%" alt="Profile Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B23,45:312E81,100:00C9FF&height=230&section=header&text=GOVIND%20KUMAR%20SRIVASTAVA&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20%7C%20LEARNING%20%7C%20INNOVATING&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Animated Header"/>
 
 <br/>
 
-<h3> B.Tech Student &nbsp;•&nbsp; AI Enthusiast &nbsp;•&nbsp; Aspiring Software Developer </h3>
+<h3>B.Tech Student • AI Enthusiast • Aspiring Software Developer</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Learning+Java+%7C+Python+%7C+C%2B%2B;Building+Web+Experiences;Turning+Ideas+Into+Code" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Learning+Java+%7C+Python+%7C+C%2B%2B;Building+Web+Experiences;Turning+Ideas+Into+Code" alt="Animated Typing Introduction"/>
 
 <br/><br/>
 
@@ -24,9 +26,11 @@
 
 ---
 
-<!-- ================= ABOUT ================= -->
+<!-- ================================================== -->
+<!--                     ABOUT ME                       -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ ABOUT ME ✦ </h2>
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
 <p align="center">
 I'm a B.Tech student passionate about technology, programming and exploring the possibilities of Artificial Intelligence.
@@ -81,9 +85,11 @@ Web Development
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ================================================== -->
+<!--                    TECH STACK                      -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ TECHNOLOGIES & TOOLS ✦ </h2>
+<h2 align="center">✦ TECHNOLOGIES & TOOLS ✦</h2>
 
 <h3 align="center">Programming Languages</h3>
 
@@ -105,9 +111,11 @@ Web Development
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
+<!-- ================================================== -->
+<!--                    CURRENT FOCUS                   -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ CURRENTLY EXPLORING ✦ </h2>
+<h2 align="center">✦ CURRENTLY EXPLORING ✦</h2>
 
 <table align="center">
 <tr>
@@ -122,7 +130,7 @@ Learning about Artificial Intelligence and intelligent technologies.
 </td>
 <td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/Programming-Development-00C9FF?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<img src="https://img.shields.io/badge/Programming-Development-00C9FF?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -133,7 +141,7 @@ Strengthening programming fundamentals and logical thinking.
 <tr>
 <td align="center" width="50%">
 
-<img src="https://img.shields.io/badge/DSA-Problem_Solving-8B5CF6?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
+<img src="https://img.shields.io/badge/DSA-Problem_Solving-8B5CF6?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -146,7 +154,7 @@ Practicing algorithms and data structures.
 
 <br/><br/>
 
-Exploring modern web technologies and building projects.
+Exploring web technologies and building projects.
 
 </td>
 </tr>
@@ -154,9 +162,11 @@ Exploring modern web technologies and building projects.
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+<!-- ================================================== -->
+<!--                   GITHUB ANALYTICS                 -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ GITHUB ANALYTICS ✦ </h2>
+<h2 align="center">✦ GITHUB ANALYTICS ✦</h2>
 
 <div align="center">
 
@@ -171,9 +181,11 @@ Exploring modern web technologies and building projects.
 
 ---
 
-<!-- ================= STREAK ================= -->
+<!-- ================================================== -->
+<!--                  CONTRIBUTION STREAK               -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ CONTRIBUTION STREAK ✦ </h2>
+<h2 align="center">✦ CONTRIBUTION STREAK ✦</h2>
 
 <p align="center">
 <img width="75%" src="https://streak-stats.demolab.com?user=govindkumarsrivastavacg&theme=tokyonight&hide_border=true&background=0B1B23&ring=00C9FF&fire=8B5CF6&currStreakLabel=00C9FF" alt="GitHub Streak"/>
@@ -181,9 +193,11 @@ Exploring modern web technologies and building projects.
 
 ---
 
-<!-- ================= TROPHIES ================= -->
+<!-- ================================================== -->
+<!--                  GITHUB TROPHIES                    -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ GITHUB ACHIEVEMENTS ✦ </h2>
+<h2 align="center">✦ GITHUB ACHIEVEMENTS ✦</h2>
 
 <p align="center">
 <img src="https://gitshine.com/trophy?username=govindkumarsrivastavacg&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies"/>
@@ -191,9 +205,11 @@ Exploring modern web technologies and building projects.
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
+<!-- ================================================== -->
+<!--                CONTRIBUTION ACTIVITY                -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ CONTRIBUTION ACTIVITY ✦ </h2>
+<h2 align="center">✦ CONTRIBUTION ACTIVITY ✦</h2>
 
 <p align="center">
 <img width="100%" src="https://gitbanners.com/govindkumarsrivastavacg/activity.svg?theme=tokyo-night&border=0" alt="Contribution Graph"/>
@@ -201,11 +217,24 @@ Exploring modern web technologies and building projects.
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ================================================== -->
+<!--                 ANIMATED SNAKE                      -->
+<!-- ================================================== -->
 
-<h2 align="center"> ✦ LET'S CONNECT ✦ </h2>
+<h2 align="center">✦ WATCH MY CONTRIBUTIONS MOVE ✦</h2>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/govindkumarsrivastavacg/govindkumarsrivastavacg/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+</p>
+
+<!-- ================================================== -->
+<!--                    CONNECT                          -->
+<!-- ================================================== -->
+
+<h2 align="center">✦ LET'S CONNECT ✦</h2>
+
+<p align="center">
+
 <a href="https://www.linkedin.com/in/govind-kumar-srivastava-368269427/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
@@ -217,6 +246,7 @@ Exploring modern web technologies and building projects.
 <a href="https://github.com/govindkumarsrivastavacg">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 </p>
 
 <br/>
@@ -233,7 +263,8 @@ Exploring modern web technologies and building projects.
 
 </div>
 
-<!-- ================= FOOTER ================= -->
+<!-- ================================================== -->
+<!--                     FOOTER                         -->
+<!-- ================================================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B23,50:312E81,100:00C9FF&height=120&section=footer" width="100%" alt="Footer"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B23,50:312E81,100:00C9FF&height=140&section=footer&text=THANKS%20FOR%20VISITING&fontSize=18&fontColor=ffffff&animation=twinkling" width="100%" alt="Animated Footer"/>
