@@ -82,10 +82,8 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=govindkumarsrivastavacg&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://gitbanners.com/govindkumarsrivastavacg/activity.svg?theme=tokyo-night&border=0" alt="Contribution Graph" />
 </p>
-
----
 
 ## 🌎 Connect With Me
 
