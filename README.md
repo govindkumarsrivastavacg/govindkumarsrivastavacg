@@ -102,22 +102,20 @@ B.Tech Student • AI Enthusiast • Aspiring Software Developer
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/govind-kumar-srivastava-368269427/">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-</a>
+  <a href="https://www.linkedin.com/in/govind-kumar-srivastava-368269427/">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
 
   
 
-<a href="mailto:govind.kumar.srivastava.cg@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
-</a>
+  <a href="mailto:govind.kumar.srivastava.cg@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
 
   
-
-<a href="https://github.com/govindkumarsrivastavacg">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-</a>
-
+  <a href="https://github.com/govindkumarsrivastavacg">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
 </p>
 
 ---
