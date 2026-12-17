@@ -73,15 +73,11 @@
   <img src="https://streak-stats.demolab.com?user=govindkumarsrivastavacg&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=govindkumarsrivastavacg&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
+  <img src="https://gitshine.com/trophy?username=govindkumarsrivastavacg&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
 </p>
-
----
 
 ## 📈 Contribution Graph
 
