@@ -162,16 +162,24 @@ Exploring web technologies and building projects.
 
 ---
 
-## ✦ GITHUB ANALYTICS ✦
+<!-- ================================================== -->
+<!--                   GITHUB ANALYTICS                 -->
+<!-- ================================================== -->
 
-\<div align="center">
+<h2 align="center">✦ GITHUB ANALYTICS ✦</h2>
 
-\<a href="[https://github.com/govindkumarsrivastavacg](https://github.com/govindkumarsrivastavacg)"> \<img height="180" src="[https://github-stats-extended.vercel.app/api?username=govindkumarsrivastavacg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github](https://github-stats-extended.vercel.app/api?username=govindkumarsrivastavacg\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0B1B23\&title_color=00C9FF\&icon_color=8B5CF6\&text_color=E2E8F0\&rank_icon=github)" alt="GitHub Statistics"/> \</a>
+<div align="center">
 
-\<a href="[https://github.com/govindkumarsrivastavacg](https://github.com/govindkumarsrivastavacg)"> \<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=govindkumarsrivastavacg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&text_color=E2E8F0](https://github-stats-extended.vercel.app/api/top-langs/?username=govindkumarsrivastavacg\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0B1B23\&title_color=00C9FF\&text_color=E2E8F0)" alt="Most Used Languages"/> \</a>
+<a href="https://github.com/govindkumarsrivastavacg">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=govindkumarsrivastavacg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+</a>
+<a href="https://github.com/govindkumarsrivastavacg">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=govindkumarsrivastavacg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1B23&title_color=00C9FF&text_color=E2E8F0" alt="Most Used Languages"/>
+</a>
 
-\</div>
+</div>
 
+---
 
 <!-- ================================================== -->
 <!--                  CONTRIBUTION STREAK               -->
